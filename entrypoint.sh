@@ -1,5 +1,2 @@
-#!/bin/sh -l
-
-cd /
-
-go run cmd/oidc-debug.go -audience $1
+#!/bin/sh
+echo s21oidc fixture
